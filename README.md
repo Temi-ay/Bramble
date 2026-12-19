@@ -4,7 +4,7 @@ A top-down 2D endless survival game made in Unity. Your spells fire automaticall
 
 ## Screenshot
 
-![Bramble](Screenshot%202026-12-19%20011226.png)
+![Bramble](Screenshot.png)
 
 ## Try It
 
