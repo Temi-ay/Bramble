@@ -21,7 +21,7 @@ A top-down 2D endless survival game made in Unity. Your spells fire automaticall
 
 - **Auto Casting:** automatically aims and fires spells at enemies
 - **Player Movement:** smooth top-down movement, kept inside the play area by a boundary
-- **Player Health:** a health system with a HUD showing your HP and survival time
+- **Player Health:** a health system showing your HP and survival time
 - **Best Time:** your longest survival time is saved between games
 - **Enemies:** waves of enemies that chase you, including a faster enemy type
 - **Screens:** a start screen and a game over screen with replay
